@@ -28,3 +28,4 @@ class LAST_DROP_API UCBL_Math : public UBlueprintFunctionLibrary
 	UFUNCTION(BlueprintPure, Category = "KeyUtils")
 	static FName GetInternalKeyName(FKey Key);
 };
+
