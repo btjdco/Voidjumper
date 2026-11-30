@@ -91,9 +91,15 @@ Content/FootstepSFXPackULTIMATE
 Content/MaleCharVocLITE
 Content/50_Sandstones_Pack
 Content/EssentialMonsterSoundsPack
-Content/50_Sandstones_Pack
 Content/CharacterStatus
+Content/EssentialMonsterSoundsPack
 
+#StartAssets
+Content/Weapons
+Content/StarterContent
+Content/Characters
+Content/FirstPerson
+Content/Input
 
 #Rig
 Content/ProjectSub/Rig
