@@ -75,24 +75,8 @@ Plugins/**/Intermediate/*
 DerivedDataCache/*
 
 #ReferenceAssets
-Content/AIBehaviorSystem/
-Content/BasicLocomotionSet/
-Content/DeathAnimationsPack/
-Content/Fab/
-Content/FreeLadderAnimationSet/
-Content/PistolAnimsetPro/
-Content/ShamblingZombie/
-Content/Splash/
-Content/ThiefMoveSet/
-Content/ZombieAnimations/
-Content/SciFiResearchCenter
-Content/StorePropsCollection
-Content/FootstepSFXPackULTIMATE
-Content/MaleCharVocLITE
-Content/50_Sandstones_Pack
-Content/EssentialMonsterSoundsPack
-Content/CharacterStatus
-Content/EssentialMonsterSoundsPack
+Content/Gun_Scifi_FXPack
+Content/SoundREF
 
 #StartAssets
 Content/Weapons
